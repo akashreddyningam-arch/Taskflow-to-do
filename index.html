@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | To-do Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="logo">✦ TaskFlow</div>
+      <p class="tagline">Make today count, one task at a time.</p>
+    </header>
+    <section class="panel">
+      <h1>Your tasks</h1>
+      <form id="taskForm">
+        <input id="taskInput" type="text" maxlength="120" placeholder="What needs to get done?" autocomplete="off" required>
+        <button type="submit">+ Add task</button>
+      </form>
+      <div class="filters" role="group" aria-label="Task filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="active">Pending</button>
+        <button class="filter" data-filter="done">Completed</button>
+      </div>
+      <ul id="taskList"></ul>
+      <div id="empty" class="empty">🌱 No tasks here yet. Add one to get started!</div>
+      <footer><span id="count">0 tasks left</span><button id="clearDone" class="clear">Clear completed</button></footer>
+    </section>
+    <p class="note">Your tasks stay saved in this browser.</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
